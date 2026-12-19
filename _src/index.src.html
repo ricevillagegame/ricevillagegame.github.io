@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rice Village: Folk Games</title>
+<meta name="description" content="A cozy 3D village full of classic folk games. Fly kites, pull the rope and smash the clay pot, solo or with friends. Made by a mom and dad after work.">
+<meta property="og:title" content="Rice Village: Folk Games">
+<meta property="og:description" content="Classic folk games in a cozy 3D village. Play solo or with friends. Out now on iPhone, coming soon on Android.">
+<meta property="og:image" content="https://ricevillagegame.github.io/img/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ricevillagegame.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4e6e2b">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-apple" viewBox="0 0 24 24">{{ic:apple}}</symbol>
+    <symbol id="i-googleplay" viewBox="0 0 24 24">{{ic:googleplay}}</symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24">{{ic:facebook}}</symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">{{ic:instagram}}</symbol>
+    <symbol id="i-threads" viewBox="0 0 24 24">{{ic:threads}}</symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24">{{ic:youtube}}</symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24">{{ic:tiktok}}</symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">{{ic:x}}</symbol>
+    <symbol id="i-bluesky" viewBox="0 0 24 24">{{ic:bluesky}}</symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="nav-brand" href="#top"><img src="img/icon_192.webp" width="40" height="40" alt=""><span>Rice Village</span></a>
+  <div class="nav-links">
+    <a href="#games">Games</a>
+    <a href="#village">Village</a>
+    <a href="#follow">Follow</a>
+  </div>
+  <a class="nav-cta" href="https://apps.apple.com/app/id6833794227" target="_blank" rel="noopener">Get the game</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <div class="hero-bg" data-depth="0.2"><img class="kb" src="img/hero/village_gate.webp" width="1080" height="1920" alt="" fetchpriority="high"></div>
+    <div class="stage">
+      <div class="spr elder"><img src="img/hero/elder_sen.webp" width="486" height="720" alt=""></div>
+      <div class="spr na"><img src="img/hero/na.webp" width="317" height="600" alt=""></div>
+    </div>
+  </div>
+  <div class="hero-copy" data-depth="0.1" data-fade>
+    <img class="hero-icon" src="img/icon_192.webp" width="104" height="104" alt="Rice Village app icon">
+    <h1 class="title">Rice Village</h1>
+    <p class="tag">Classic folk games in a cozy 3D village</p>
+    <div class="stores">
+      <a class="btn-store" href="https://apps.apple.com/app/id6833794227" target="_blank" rel="noopener">
+        <svg width="30" height="30" aria-hidden="true"><use href="#i-apple"/></svg>
+        <span><small>Download for iPhone</small><b>App Store</b></span>
+      </a>
+      <span class="btn-soon"><svg width="18" height="18" aria-hidden="true"><use href="#i-googleplay"/></svg>Google Play · coming soon</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="story" id="story">
+  <div class="wrap two">
+    <figure class="phone" data-r><img src="img/village_ride.webp" width="720" height="1280" alt="Riding a buffalo past the rice fields" loading="lazy"></figure>
+    <div>
+      <h2>Made by a mom &amp; dad after work</h2>
+      <p class="lead">We built Rice Village so our kids could enjoy the games we grew up with in the fields and yards. Every game takes about a minute to learn and a minute or two to play.</p>
+      <dl class="facts">
+        <div><dt>Folk games</dt><dd>Tug of war, kite flying, pot smash, jump rope, sack race, marbles and more.</dd></div>
+        <div><dt>Play together</dt><dd>Invite 2–4 friends or family online. Four quick rounds, most stars wins.</dd></div>
+        <div><dt>Safe and friendly</dt><dd>Preset chat and short filtered messages. Report and block anytime.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band green games" id="games">
+  <div class="wrap head-row">
+    <div>
+      <h2>Games from the village yard</h2>
+      <p class="lead">Each game opens with a painted card. Then it's your turn.</p>
+    </div>
+    <div class="car-btns">
+      <button type="button" id="prev" aria-label="Previous games"><svg width="22" height="22" style="transform:scaleX(-1)" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" id="next" aria-label="Next games"><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+  <div class="car" id="car" tabindex="0" aria-label="Game cards">{{GAMES}}</div>
+  <div class="wrap">
+    <h3 class="sub">In the game</h3>
+    <div class="grid3">{{INGAME}}</div>
+  </div>
+</section>
+
+<section class="village" id="village">
+  <div class="wrap">
+    <h2 class="center">Life in the village</h2>
+    <div class="rows">
+      <article class="row">
+        <figure class="frame" data-r><img src="img/shots/s05.webp" srcset="img/shots/s05_m.webp 800w, img/shots/s05.webp 1280w" sizes="(max-width: 860px) 92vw, 660px" width="1280" height="590" alt="Hide and seek under the banyan tree" loading="lazy"></figure>
+        <div class="row-copy">
+          <h3>Hide and seek under the banyan</h3>
+          <p>Walk around, wave to the villagers and start a round of hide and seek with 2–8 players.</p>
+        </div>
+      </article>
+      <article class="row flip">
+        <figure class="frame" data-r><img src="img/shots/s02.webp" srcset="img/shots/s02_m.webp 800w, img/shots/s02.webp 1280w" sizes="(max-width: 860px) 92vw, 660px" width="1280" height="590" alt="Flying over your own farm" loading="lazy"></figure>
+        <div class="row-copy">
+          <h3>Grow your own rice farm</h3>
+          <p>Plant rice, raise chickens and ducks, fill orders and decorate your yard.</p>
+        </div>
+      </article>
+      <article class="row">
+        <figure class="frame" data-r><img src="img/shots/s07.webp" srcset="img/shots/s07_m.webp 800w, img/shots/s07.webp 1280w" sizes="(max-width: 860px) 92vw, 660px" width="1280" height="590" alt="Riding a cart through the village" loading="lazy"></figure>
+        <div class="row-copy">
+          <h3>Ride, glide and fly</h3>
+          <p>Hop on a horse, pull a cart or fly a kite high over the fields.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="kids">
+      <div>
+        <h3>Pick your village kid</h3>
+        <p>Choose a kid, then change the hair and outfit colors.</p>
+      </div>
+      <ul class="faces" aria-hidden="true">{{AVATARS}}</ul>
+    </div>
+
+    <div class="grid4">{{MORE}}</div>
+  </div>
+</section>
+
+<section class="band night" id="night">
+  <div class="stars" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap two rev">
+    <div>
+      <h2>Stay until the fireflies come out</h2>
+      <p class="lead">The sun sets over the fields, the moon comes up and the village lights up. Some days it rains.</p>
+    </div>
+    <div class="phone-col">
+      <figure class="phone" data-r><img class="kb" src="img/village_night.webp" width="720" height="1280" alt="Fireflies over the village pond at night" loading="lazy"></figure>
+      <i class="fly f1" aria-hidden="true"></i><i class="fly f2" aria-hidden="true"></i><i class="fly f3" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<section class="follow" id="follow">
+  <div class="wrap">
+    <h2 class="center">Follow along</h2>
+    <p class="lead center">New clips from the village.</p>
+    <ul class="social">
+      <li><a href="https://www.facebook.com/profile.php?id=61596817866856" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-facebook"/></svg>Facebook</a></li>
+      <li><a href="https://www.instagram.com/ricevillage2026/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a></li>
+      <li><a href="https://www.threads.com/@ricevillage2026" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-threads"/></svg>Threads</a></li>
+      <li><a href="https://www.youtube.com/@ricevillagegame" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@rice.village3" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok</a></li>
+      <li><a href="https://x.com/ricevillagegame" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-x"/></svg>X</a></li>
+      <li><a href="https://bsky.app/profile/ricevillagegame.bsky.social" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-bluesky"/></svg>Bluesky</a></li>
+    </ul>
+
+    <div class="support" id="support">
+      <h2>Support</h2>
+      <p>Found a bug, need help or want to delete your account? Email us with your <b>Player ID</b> (in the game's Settings):</p>
+      <p class="mail"><a href="mailto:langluadev@gmail.com">langluadev@gmail.com</a></p>
+      <p class="muted" lang="vi">Hỗ trợ tiếng Việt: gửi email kèm mã người chơi (trong Cài đặt của game).</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band green foot">
+  <div class="wrap foot-in">
+    <img src="img/icon_192.webp" width="72" height="72" alt="" loading="lazy">
+    <p class="foot-title">See you in the village</p>
+    <div class="stores">
+      <a class="btn-store" href="https://apps.apple.com/app/id6833794227" target="_blank" rel="noopener">
+        <svg width="30" height="30" aria-hidden="true"><use href="#i-apple"/></svg>
+        <span><small>Download for iPhone</small><b>App Store</b></span>
+      </a>
+      <span class="btn-soon"><svg width="18" height="18" aria-hidden="true"><use href="#i-googleplay"/></svg>Google Play · coming soon</span>
+    </div>
+    <p class="foot-links"><a href="privacy.html">Privacy Policy</a> · <a href="mailto:langluadev@gmail.com">Contact</a> · © 2026 Rice Village</p>
+  </div>
+</footer>
+
+<script src="landing.js" defer></script>
+</body>
+</html>
